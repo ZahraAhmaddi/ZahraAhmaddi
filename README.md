@@ -1,53 +1,71 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Zahra Ahmadi</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ Still exploring, constantly learning, always curious.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zahraahmaddi"><img src="https://www.gitskins.com/api/section/stats?username=zahraahmaddi&theme=github-dark&mode=dark" alt="zahraahmaddi's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=zahraahmaddi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="zahraahmaddi's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=zahraahmaddi&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=zahraahmaddi&theme=github-dark&mode=dark" alt="Zahra Ahmadi's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=zahraahmaddi&theme=github-dark&mode=dark" alt="zahraahmaddi's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Zahra%20Ahmadi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+ <!-- Retro pixel-inspired GitHub profile README -->
 
 <div align="center">
-  <!---->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:171a2b,50:252b45,100:171a2b&text=ZAHRA%20AHMADI&fontColor=f5e9d2&fontSize=48&fontAlignY=45&desc=building%20my%20own%20path%20in%20tech&descAlignY=67&descSize=15" />
+
+### ✦ Still exploring, constantly learning, always curious. ✦
+
+[![GitHub followers](https://img.shields.io/github/followers/ZahraAhmaddi?style=flat&logo=github&color=8b9cf6&labelColor=171a2b)](https://github.com/ZahraAhmaddi?tab=followers)
+
 </div>
 
-<p align="center"><sub>Zahra Ahmadi</sub></p>
+---
 
-<p align="center"><sub>Zahra Ahmadi · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=zahraahmaddi">GitSkins</a></sub></p>
+## ▸ ABOUT ME
+
+> Computer Science student  
+> Exploring software development and different areas of technology  
+> Learning by building, experimenting, and asking questions  
+> Currently figuring out what I enjoy creating most
+
+I don't have a fixed specialization yet — I'm using projects and hands-on practice to discover the fields I want to go deeper into.
+
+## ▸ CURRENT QUEST
+
+- Learning and improving my programming foundations
+- Building projects and understanding the engineering behind them
+- Exploring different areas of computer science
+
+## ▸ SELECTED PROJECT
+
+### 🗂️ Roo Mizi — To-Do App
+
+A task management web application developed as a Software Engineering project.
+
+- Python · Flask · Flask-SQLAlchemy
+- Task creation, editing, status management, and deletion
+- Input validation and CSRF protection
+- Software quality evaluation and automated tests
+
+[↗ View repository](https://github.com/ZahraAhmaddi/ROO-MIZI-ToDoApp)
+
+## ▸ TECH I WORK WITH
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,flask,sqlite&theme=dark" />
+
+</div>
+
+## ▸ GITHUB ACTIVITY
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&hide_border=true&bg_color=171a2b&title_color=c7a7ff&icon_color=8b9cf6&text_color=e8e4f0" />
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ZahraAhmaddi&theme=transparent&hide_border=true&background=171a2b&ring=c7a7ff&fire=ffcc80&currStreakLabel=c7a7ff" />
+
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZahraAhmaddi&layout=compact&hide_border=true&bg_color=171a2b&title_color=c7a7ff&text_color=e8e4f0" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✧ Thanks for stopping by ✧
+
+*One commit at a time.*
+
+</div>
