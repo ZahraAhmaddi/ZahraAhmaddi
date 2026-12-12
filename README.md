@@ -1,7 +1,9 @@
 <div align="center">
+  <img src="profile-banner.png.png" width="100%" alt="Zahra Ahmadi - Pixel Art Workspace"/>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=999999&color=4ADE80&center=true&vCenter=true&width=260&lines=%3E+ABOUT" alt="ABOUT"/>
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=4ADE80&center=true&vCenter=true&width=240&height=38&lines=%3E+ABOUT" alt="ABOUT"/>
 </div>
 
 <table>
@@ -23,16 +25,10 @@ Python developer. Working on ROO-MIZI-ToDoApp right now.
 </tr>
 </table>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9" height="135" alt="GitHub statistics"/>
-
-</div>
-
 ---
 
 <div align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=999999&color=4ADE80&width=260&height=35&lines=%3E+PROJECTS" alt="PROJECTS"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=4ADE80&width=260&height=38&lines=%3E+PROJECTS" alt="PROJECTS"/>
 </div>
 
 <table>
@@ -73,15 +69,27 @@ Python developer. Working on ROO-MIZI-ToDoApp right now.
 ---
 
 <div align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=999999&color=4ADE80&width=330&height=35&lines=%3E+TECH+STACK" alt="TECH STACK"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=4ADE80&width=330&height=38&lines=%3E+ACTIVITY" alt="ACTIVITY"/>
+</div>
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/4ADE80/ZahraAhmaddi" alt="Zahra Ahmaddi GitHub contribution activity" width="100%"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9" height="135" alt="GitHub statistics"/>
+</div>
+
+---
+
+<div align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=4ADE80&width=330&height=38&lines=%3E+TECH+STACK" alt="TECH STACK"/>
 </div>
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode&theme=dark" alt="Python, C++, Flask, SQLite, Git, GitHub, VS Code"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode&theme=dark" alt="Python, C++, Flask, SQLite, Git, GitHub, VS Code"/>
 </p>
 
 ---
 
 <div align="center">
-<sub>✦ One commit at a time. ✦</sub>
+  <sub>✦ One commit at a time. ✦</sub>
 </div>
