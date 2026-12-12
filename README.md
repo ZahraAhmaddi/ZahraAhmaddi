@@ -1,10 +1,8 @@
+<div align="center">
+  <img src="profile-banner.png.png" width="100%" alt="Zahra Ahmadi - Pixel Art Workspace"/>
+</div>
 
-
-\<div align="center">
-&#x20; \<img src="profile-banner.png.png" width="100%" alt="Zahra Ahmadi - Pixel Art Workspace"/>
-\</div>
-
-\<h3 align="center">✦ Still exploring, constantly learning, always curious. ✦\</h3>
+<h3 align="center">✦ Still exploring, constantly learning, always curious. ✦</h3>
 
 ---
 
@@ -31,16 +29,23 @@ A task management web application built with Python and Flask.
 
 ### `> TECH STACK`
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode](https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode" alt="Python, C++, Flask, SQLite, Git, GitHub, VS Code"/>
+</p>
 
 ### `> GITHUB ACTIVITY`
 
-\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" height="150"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ZahraAhmaddi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=ZahraAhmaddi\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" height="150"/> \</div>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZahraAhmaddi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" alt="Top languages"/>
+</div>
 
-\<div align="center">   \<img src="[https://streak-stats.demolab.com?user=ZahraAhmaddi&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=ZahraAhmaddi\&theme=tokyonight\&hide_border=true\&background=0D1117)"/> \</div>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ZahraAhmaddi&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak stats"/>
+</div>
 
 ---
 
-\<div align="center">
-&#x20; \<sub>✦ One commit at a time. ✦\</sub>
-\</div>
+<div align="center">
+  <sub>✦ One commit at a time. ✦</sub>
+</div>
