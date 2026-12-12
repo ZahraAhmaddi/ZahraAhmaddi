@@ -1,51 +1,87 @@
 <div align="center">
-  <img src="profile-banner.png.png" width="100%" alt="Zahra Ahmadi - Pixel Art Workspace"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=999999&color=4ADE80&center=true&vCenter=true&width=260&lines=%3E+ABOUT" alt="ABOUT"/>
+
 </div>
 
-<h3 align="center">✦ Still exploring, constantly learning, always curious. ✦</h3>
+<table>
+<tr>
+<td>
+
+# Zahra Ahmadi
+
+Python developer. Working on ROO-MIZI-ToDoApp right now.
+
+<br/>
+
+<sub>Computer Science student · Learning by building · Exploring software development</sub>
+
+</td>
+<td width="150" align="center">
+<img src="https://avatars.githubusercontent.com/u/219265606?v=4" width="112" alt="Zahra Ahmadi profile picture"/>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9" height="135" alt="GitHub statistics"/>
+
+</div>
 
 ---
 
-### `> ABOUT ME`
+<div align="left">
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=999999&color=4ADE80&width=260&height=35&lines=%3E+PROJECTS" alt="PROJECTS"/>
+</div>
 
-- Computer Science student
-- Exploring software development and different areas of technology
-- Learning by building, experimenting, and asking questions
-- Currently figuring out what I enjoy creating most
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### `> CURRENTLY`
+<a href="https://github.com/ZahraAhmaddi/ROO-MIZI-ToDoApp">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ZahraAhmaddi&repo=ROO-MIZI-ToDoApp&theme=github_dark&hide_border=true" width="100%" alt="ROO-MIZI-ToDoApp"/>
+</a>
 
-- Strengthening my programming foundations
-- Working on personal and university projects
-- Exploring new technologies and tools
+</td>
+<td width="50%" valign="top">
 
-### `> FEATURED PROJECT`
+<a href="https://github.com/ZahraAhmaddi/ZahraAhmaddi">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ZahraAhmaddi&repo=ZahraAhmaddi&theme=github_dark&hide_border=true" width="100%" alt="ZahraAhmaddi"/>
+</a>
 
-[**Roo Mizi — To-Do App**](https://github.com/ZahraAhmaddi/ROO-MIZI-ToDoApp)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A task management web application built with Python and Flask.
+<a href="https://github.com/ZahraAhmaddi/git-dir">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ZahraAhmaddi&repo=git-dir&theme=github_dark&hide_border=true" width="100%" alt="git-dir"/>
+</a>
 
-`Python` · `Flask` · `SQLite` · `SQLAlchemy`
+</td>
+<td width="50%" valign="top">
 
-### `> TECH STACK`
+<a href="https://github.com/ZahraAhmaddi/git-journey">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ZahraAhmaddi&repo=git-journey&theme=github_dark&hide_border=true" width="100%" alt="git-journey"/>
+</a>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode" alt="Python, C++, Flask, SQLite, Git, GitHub, VS Code"/>
+</td>
+</tr>
+</table>
+
+---
+
+<div align="left">
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=999999&color=4ADE80&width=330&height=35&lines=%3E+TECH+STACK" alt="TECH STACK"/>
+</div>
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,flask,sqlite,git,github,vscode&theme=dark" alt="Python, C++, Flask, SQLite, Git, GitHub, VS Code"/>
 </p>
 
-### `> GITHUB ACTIVITY`
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZahraAhmaddi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZahraAhmaddi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ZahraAhmaddi&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak stats"/>
-</div>
-
 ---
 
 <div align="center">
-  <sub>✦ One commit at a time. ✦</sub>
+<sub>✦ One commit at a time. ✦</sub>
 </div>
