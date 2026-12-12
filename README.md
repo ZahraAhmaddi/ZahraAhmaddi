@@ -1,7 +1,7 @@
 
 
 \<div align="center">
-&#x20; \<img src="profile-banner.png" width="100%" alt="Zahra Ahmadi - Pixel Art Workspace"/>
+&#x20; \<img src="profile-banner.png.png" width="100%" alt="Zahra Ahmadi - Pixel Art Workspace"/>
 \</div>
 
 \<h3 align="center">✦ Still exploring, constantly learning, always curious. ✦\</h3>
