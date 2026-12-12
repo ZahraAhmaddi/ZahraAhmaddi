@@ -1,4 +1,4 @@
-<h1 align="center">Hey <img src="profile-banner.png.png" height="30px" width="30px"> I'm Zahra Ahmadi</h1>
+<img src="profile-banner.png.png" height="30px" width="30px">
 
 <img src="profile-banner.png.png" alt="Banner" width="100%" />
 
