@@ -1,4 +1,3 @@
-<img src="profile-banner.png.png" height="30px" width="30px">
 
 <img src="profile-banner.png.png" alt="Banner" width="100%" />
 
